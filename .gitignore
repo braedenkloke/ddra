@@ -1,3 +1,18 @@
-__pycache__/
+# Project
+output/event_logs/*
+output/protocols/*
+output/distributions/*
+share/
 *dummy*
+
+# Dependencies
 /pyspn
+
+# Python
+__pycache__/
+bin/
+lib/
+pyvenv.cfg
+
+# Vim
+*.swp
